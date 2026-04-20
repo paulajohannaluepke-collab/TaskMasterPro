@@ -121,8 +121,14 @@ androidTest-results/
 # Local configuration
 local.properties
 
-# Gradle wrapper
-gradle/wrapper/gradle-wrapper.jar
+# Gradle wrapper - exclude large files
+gradle/wrapper/*.jar
+gradle/wrapper/*.zip
 
 # APK signing
 keystore.properties
+
+# Build cache
+.build/
+.gradle/
+build/
