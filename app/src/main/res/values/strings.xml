@@ -1,0 +1,144 @@
+<resources>
+    <string name="app_name">TaskMaster Pro</string>
+    
+    <!-- Navigation -->
+    <string name="nav_tasks">Aufgaben</string>
+    <string name="nav_calendar">Kalender</string>
+    <string name="nav_statistics">Statistiken</string>
+    <string name="nav_settings">Einstellungen</string>
+    
+    <!-- Main Activity -->
+    <string name="welcome_back">Willkommen zurück!</string>
+    <string name="today_tasks">Heute: %d Aufgaben</string>
+    <string name="week_tasks">Woche: %d Aufgaben</string>
+    <string name="quick_task">Schnelle Aufgabe</string>
+    <string name="new_task">Neue Aufgabe erstellen</string>
+    <string name="my_tasks">Meine Aufgaben</string>
+    <string name="all_tasks">Alle Aufgaben anzeigen</string>
+    <string name="calendar_view">Kalenderansicht</string>
+    <string name="schedule_overview">Terminübersicht</string>
+    <string name="statistics">Statistiken</string>
+    <string name="show_progress">Fortschritt anzeigen</string>
+    
+    <!-- Task List -->
+    <string name="task_list">Aufgabenliste</string>
+    <string name="all_tasks_filter">Alle Aufgaben</string>
+    <string name="search_tasks">Aufgaben suchen...</string>
+    <string name="add_task">Aufgabe hinzufügen</string>
+    <string name="no_tasks">Keine Aufgaben gefunden</string>
+    <string name="no_tasks_description">Erstelle deine erste Aufgabe mit dem + Button</string>
+    
+    <!-- Task Details -->
+    <string name="task_details">Aufgabendetails</string>
+    <string name="edit_task">Bearbeiten</string>
+    <string name="delete_task">Löschen</string>
+    <string name="share_task">Teilen</string>
+    <string name="task_title">Titel</string>
+    <string name="task_description">Beschreibung</string>
+    <string name="task_status">Status</string>
+    <string name="task_priority">Priorität</string>
+    <string name="task_category">Kategorie</string>
+    <string name="task_due_date">Fälligkeitsdatum</string>
+    <string name="task_created">Erstellt</string>
+    <string name="task_updated">Aktualisiert</string>
+    <string name="task_attachments">Anhänge</string>
+    <string name="task_comments">Kommentare</string>
+    <string name="task_history">Verlauf</string>
+    <string name="add_comment">Kommentar hinzufügen...</string>
+    
+    <!-- Create/Edit Task -->
+    <string name="create_task">Neue Aufgabe</string>
+    <string name="edit_task_title">Aufgabe bearbeiten</string>
+    <string name="task_title_hint">Titel der Aufgabe</string>
+    <string name="task_description_hint">Beschreibung der Aufgabe</string>
+    <string name="save_task">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="required_field">Pflichtfeld</string>
+    
+    <!-- Priority -->
+    <string name="priority_high">Hoch</string>
+    <string name="priority_medium">Mittel</string>
+    <string name="priority_low">Niedrig</string>
+    
+    <!-- Status -->
+    <string name="status_todo">Offen</string>
+    <string name="status_in_progress">In Bearbeitung</string>
+    <string name="status_completed">Erledigt</string>
+    
+    <!-- Categories -->
+    <string name="category_work">Arbeit</string>
+    <string name="category_study">Studium</string>
+    <string name="category_personal">Privat</string>
+    <string name="category_health">Gesundheit</string>
+    <string name="category_shopping">Einkaufen</string>
+    <string name="add_category">Kategorie hinzufügen</string>
+    
+    <!-- Calendar -->
+    <string name="calendar">Kalender</string>
+    <string name="today">Heute</string>
+    <string name="tomorrow">Morgen</string>
+    <string name="this_week">Diese Woche</string>
+    <string name="tasks_due">%d Aufgaben fällig</string>
+    <string name="tasks_planned">%d Aufgaben geplant</string>
+    
+    <!-- Settings -->
+    <string name="settings">Einstellungen</string>
+    <string name="profile">Profil</string>
+    <string name="notifications">Benachrichtigungen</string>
+    <string name="push_notifications">Push-Benachrichtigungen</string>
+    <string name="email_reminders">E-Mail-Erinnerungen</string>
+    <string name="notification_sound">Ton bei Erinnerungen</string>
+    <string name="vibration">Vibration</string>
+    <string name="appearance">Darstellung</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="font_size">Schriftgröße</string>
+    <string name="color_scheme">Farbschema</string>
+    <string name="data_sync">Daten &amp; Synchronisation</string>
+    <string name="auto_backup">Automatische Sicherung</string>
+    <string name="cloud_sync">Cloud-Synchronisation</string>
+    <string name="last_backup">Letzte Sicherung</string>
+    <string name="storage_usage">Speicherplatz</string>
+    <string name="privacy">Datenschutz</string>
+    <string name="privacy_policy">Datenschutzerklärung</string>
+    <string name="terms_of_service">Nutzungsbedingungen</string>
+    <string name="delete_all_data">Alle Daten löschen</string>
+    <string name="about">Über</string>
+    <string name="version">Version</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_reminders">Erinnerungen</string>
+    <string name="notification_channel_tasks">Aufgaben</string>
+    <string name="task_reminder">Aufgabenerinnerung</string>
+    <string name="task_due_soon">Aufgabe fällig: %s</string>
+    <string name="task_overdue">Aufgabe überfällig: %s</string>
+    
+    <!-- Dialogs -->
+    <string name="delete_task_title">Aufgabe löschen</string>
+    <string name="delete_task_message">Möchtest du diese Aufgabe wirklich löschen?</string>
+    <string name="delete">Löschen</string>
+    <string name="confirm">Bestätigen</string>
+    <string name="ok">OK</string>
+    
+    <!-- Errors -->
+    <string name="error_generic">Ein Fehler ist aufgetreten</string>
+    <string name="error_network">Keine Netzwerkverbindung</string>
+    <string name="error_save_task">Fehler beim Speichern der Aufgabe</string>
+    <string name="error_load_tasks">Fehler beim Laden der Aufgaben</string>
+    
+    <!-- Success -->
+    <string name="task_saved">Aufgabe gespeichert</string>
+    <string name="task_deleted">Aufgabe gelöscht</string>
+    <string name="task_completed">Aufgabe erledigt</string>
+    
+    <!-- Content descriptions for accessibility -->
+    <string name="cd_add_task">Aufgabe hinzufügen</string>
+    <string name="cd_menu">Menü</string>
+    <string name="cd_search">Suchen</string>
+    <string name="cd_filter">Filtern</string>
+    <string name="cd_more_options">Weitere Optionen</string>
+    <string name="cd_priority_high">Hohe Priorität</string>
+    <string name="cd_priority_medium">Mittlere Priorität</string>
+    <string name="cd_priority_low">Niedrige Priorität</string>
+    <string name="cd_task_completed">Aufgabe erledigt</string>
+    <string name="cd_task_pending">Aufgabe ausstehend</string>
+</resources>
